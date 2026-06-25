@@ -1,16 +1,41 @@
-# React + Vite
+# Devlens — GitHub Profile Explorer
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A clean React app that lets you search any GitHub username and instantly view
+their profile stats and top repositories.
 
-Currently, two official plugins are available:
+**Live demo:** https://splendid-dasik-f0d001.netlify.app/
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Features
 
-## React Compiler
+- Search any public GitHub profile by username
+- Displays avatar, bio, followers, following, and repo count
+- Shows location, company, and website when available
+- Lists top 6 repositories sorted by stars with language and star count
+- Handles errors gracefully — invalid usernames show a clear message
+- Fully responsive layout
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Tech stack
 
-## Expanding the ESLint configuration
+- React 19
+- Tailwind CSS v4
+- Vite
+- GitHub REST API (no API key required)
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Run locally
+
+```bash
+git clone https://github.com/<YOUR_GITHUB_USERNAME>/github-explorer.git
+cd github-explorer
+npm install
+npm run dev
+```
+
+Open `http://localhost:5173`
+
+## API
+
+Uses the public [GitHub REST API](https://docs.github.com/en/rest):
+
+- `GET /users/{username}` — profile data
+- `GET /users/{username}/repos?sort=stars&per_page=6` — top repositories
+
