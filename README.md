@@ -1,4 +1,4 @@
-# Devlens — GitHub Profile Explorer
+# Devlens - GitHub Profile Explorer
 
 A clean React app that lets you search any GitHub username and instantly view
 their profile stats and top repositories.
@@ -36,6 +36,6 @@ Open `http://localhost:5173`
 
 Uses the public [GitHub REST API](https://docs.github.com/en/rest):
 
-- `GET /users/{username}` — profile data
-- `GET /users/{username}/repos?sort=stars&per_page=6` — top repositories
+- `GET /users/{username}` - profile data
+- `GET /users/{username}/repos?sort=stars&per_page=6` - top repositories
 
